@@ -1,0 +1,35 @@
+.form-section {
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  width:100vw;
+  height:100vh;
+  border:5px solid black;
+  
+  border-radius:5px;
+}
+.form-section form{
+  background-color:blue;
+  width:40%;
+  position:relative;
+  padding:20px 0;
+}
+.form-input {
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+}
+.form-input input {
+  width:80%;
+  height:1.5rem;
+}
+.form-input h3{
+  color:white;
+  width:80%;
+}
+.form-input button {
+  padding:15px 40px;
+  margin-top:10px;
+}
